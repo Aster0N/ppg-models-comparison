@@ -1,5 +1,8 @@
 data_raw/WindowData/
-data_raw/results/
+data_raw/results/Denoised_Result/IMAT
+data_raw/results/Denoised_Result/Kalman
+data_raw/results/Denoised_Result/SVD
+data_raw/results/Denoised_Result/Wiener
 __pycache__/
 *.pyc
 *.md
