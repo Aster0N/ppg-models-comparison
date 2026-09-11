@@ -1,0 +1,6 @@
+data_raw/WindowData/
+data_raw/results/
+__pycache__/
+*.pyc
+*.md
+*.txt
