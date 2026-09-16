@@ -11,6 +11,10 @@ if _SRC_DIR not in sys.path:
 
 from config import DATASET_DIR
 
+# Polar phoneTimestamp опережает общую шкалу на 9 часов
+# Значение взять из Window_Segment._adjust_timestamps
+POLAR_OFFSET_MS = 32_400_000
+
 
 class ParticipantDataComputing:
     def __init__(self, dataset_dir: str):
@@ -40,7 +44,7 @@ class ParticipantDataComputing:
         participants_data = {
             "ppg": self.load_ppg(participant), 
             "reference": self.load_reference(participant),
-				}
+        }
         return participants_data
     
     @staticmethod
@@ -51,11 +55,57 @@ class ParticipantDataComputing:
         print(f"{title}: строк={len(data)}")
         print(data.head())
 
+    def _unify_timestamp(self, data):
+        """Приводит метку времени к единой форме
+        - Polar HR.csv[phoneTimestamp] timestamp = phoneTimestamp - 32400000
+        - Galaxy без изменений
+        """
+        if data is None:
+            return None
+        data = data.copy()
+        if "phoneTimestamp" in data.columns:
+            data["timestamp"] = data["phoneTimestamp"] - POLAR_OFFSET_MS
+            data = data.drop(columns=["phoneTimestamp"])
+        return data
+
+    def align_timestamps(self, participant: str) -> dict:
+        """Выравнивает PPG (Galaxy) и HR (Polar) по timestamp"""
+        loaded = self.load_participant(participant)
+        return {
+            "ppg": self._unify_timestamp(loaded["ppg"]),
+            "reference": self._unify_timestamp(loaded["reference"]),
+        }
+
+    @staticmethod
+    def describe_time(title: str, data) -> None:
+        """Печатает диапазон времени и продолжительность"""
+        if data is None or data.empty:
+            print(f"{title}: нет данных")
+            return
+        ts = data["timestamp"]
+        dt = ts.diff().dropna()
+        median_dt = float(dt[dt > 0].median()) if (dt > 0).any() else float("nan")
+        print(f"{title}: строк={len(data)}")
+        print(f"  диапазон: {int(ts.iloc[0])} .. {int(ts.iloc[-1])} мс"
+              f" ({(ts.iloc[-1] - ts.iloc[0]) / 1000:.1f} с)")
+        print(f"  шаг ≈ {median_dt:.1f} мс")
+
+    def run_alignment(self, participants: list | None = None) -> dict:
+        """Выравнивает и печатает диагностику по участникам"""
+        if participants is None:
+            participants = self.participants()
+        for participant in participants:
+            aligned = self.align_timestamps(participant)
+            print(f"===== {participant} =====")
+            self.describe_time("PPG      ", aligned["ppg"])
+            self.describe_time("Reference", aligned["reference"])
+            print()
+        return aligned
+
     def participants(self) -> list:
-        """Список папок участников (P01...P24)."""
         return sorted(
-            d for d in os.listdir(self.dataset_dir)
-            if d.startswith("P") and os.path.isdir(os.path.join(self.dataset_dir, d))
+            participant_dir for participant_dir in os.listdir(self.dataset_dir)
+            if participant_dir.startswith("P") and os.path.isdir(os.path.join(self.dataset_dir, participant_dir))
         )
 
     def run(self, participants: list | None = None) -> None:
@@ -71,5 +121,7 @@ class ParticipantDataComputing:
 
 
 if __name__ == "__main__":
-    ParticipantDataComputing(DATASET_DIR).run()
+    participant_comp = ParticipantDataComputing(DATASET_DIR)
+    # participant_comp.run()
+    participant_comp.run_alignment()
     
