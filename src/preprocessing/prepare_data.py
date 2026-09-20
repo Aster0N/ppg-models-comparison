@@ -3,6 +3,7 @@ from __future__ import annotations
 import os
 import sys
 
+import numpy as np
 import pandas as pd
 
 _SRC_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -102,31 +103,41 @@ class ParticipantDataComputing:
         """
         aligned = self.align_timestamps(participant)
         ppg = aligned["ppg"]
-        if ppg is None or ppg.empty:
+        reference = aligned["reference"]
+        if ppg is None or ppg.empty or reference is None or reference.empty:
             return None
 
         window_ms = window_size_s * 1000
         step_ms = step_s * 1000
-        timestamps = ppg["timestamp"]
-        values = ppg["ppg"]
+
+        ts = ppg["timestamp"].to_numpy()
+        values = ppg["ppg"].to_numpy()
+
+        ref = reference.sort_values("timestamp")
+        ref_ts = ref["timestamp"].to_numpy()
+        ref_hr = ref["hr"].to_numpy()
 
         rows = []
         window_number = 1
-        start = int(timestamps.iloc[0])
-        last_start = int(timestamps.iloc[-1]) - window_ms
+        start = int(ts[0])
+        last_start = int(ts[-1]) - window_ms
         while start <= last_start:
             end = start + window_ms
-            mask = (timestamps >= start) & (timestamps <= end)
-            # ? что такое samples
-            samples = values[mask]
-            participant_id = int(participant[1:])
-            if len(samples) > 0:
+            samples = values[(ts >= start) & (ts <= end)]
+
+            ref_slice_start = np.searchsorted(ref_ts, start, side="left")
+            ref_slice_end = np.searchsorted(ref_ts, end, side="right")
+            hr_values = ref_hr[ref_slice_start:ref_slice_end]
+
+            if len(samples) > 0 and len(hr_values) > 1:
                 rows.append({
-                    "participant_id": participant_id,
+                    "participant_id": int(participant[1:]),
                     "windowNumber": window_number,
                     "startTime": start,
                     "endTime": end,
                     "nSamples": len(samples),
+                    "nRefSamples": len(hr_values),
+                    "hr": float(np.median(hr_values)),
                     "ppg": ";".join(map(str, samples)),
                 })
                 window_number += 1
