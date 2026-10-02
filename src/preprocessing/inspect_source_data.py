@@ -19,14 +19,14 @@ class GalaxyPPGInspector:
         self.nrows = nrows
 
     def participants(self) -> list:
-        """Возвращает список папок участников"""
+        """Возвращает список папок участников формата P№№"""
         return sorted(
             participant_dir for participant_dir in os.listdir(self.dataset_dir)
             if participant_dir.startswith("P") and os.path.isdir(os.path.join(self.dataset_dir, participant_dir))
         )
 
     def get_files_list(self, participant: str) -> list:
-        """Возвращает список всех вложенных файлов"""
+        """Возвращает список всех вложенных .csv файлов"""
         base = os.path.join(self.dataset_dir, participant)
         found = []
         for curr_dir, _, files in os.walk(base):
@@ -42,6 +42,7 @@ class GalaxyPPGInspector:
         return {col: str(dtype) for col, dtype in head.dtypes.items()}
 
     def inspect_dir(self) -> pd.DataFrame:
+        """Возвращает DF со строками формата {"participant": P№№, "file": [.csv files]}"""
         rows = []
         for participant in self.participants():
             for file in self.get_files_list(participant):
@@ -71,7 +72,7 @@ def main():
 
     print("Файлы по участникам:")
     print(dataset_files.to_string(index=False))
-    print("\nПоля и типы по типам файлов:")
+    print("\nПоля и типы данных по типам файлов:")
     print(schemas.to_string(index=False))
     
     os.makedirs(os.path.join(RESULTS_DIR, "galaxyPPG_inspection"), exist_ok=True)
