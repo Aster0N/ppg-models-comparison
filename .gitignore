@@ -1,10 +1,13 @@
+__pycache__/
+*.pyc
+*.md
+*.txt
+
 data_raw/WindowData/
 data_raw/results/Denoised_Result/IMAT
 data_raw/results/Denoised_Result/Kalman
 data_raw/results/Denoised_Result/SVD
 data_raw/results/Denoised_Result/Wiener
 data_processed/*
-__pycache__/
-*.pyc
-*.md
-*.txt
+
+results/baseline/*

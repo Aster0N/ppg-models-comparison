@@ -260,15 +260,15 @@ class ParticipantDataComputing:
         output_path = os.path.join(DATA_PROCESSED_DIR, "windows.csv")
         all_windows = pd.concat(raw_frames, ignore_index=True)
         all_windows.to_csv(output_path, index=False)
-        print(f"===== окна сохранены ({output_path}) =====")
-        print(f"===== окон {len(all_windows)} участников {all_windows['participant_id'].nunique()} =====")
+        print(f"===== окна сохранены ({output_path})")
+        print(f"===== окон {len(all_windows)} участников {all_windows['participant_id'].nunique()}")
 
         if doResample and resampled_frames:
             resampled_path = os.path.join(DATA_PROCESSED_DIR, "windows_resampled.csv")
             all_resampled = pd.concat(resampled_frames, ignore_index=True)
             all_resampled.to_csv(resampled_path, index=False)
-            print(f"===== ресемплированные окна сохранены ({resampled_path}) =====")
-            print(f"===== окон {len(all_resampled)} частота {target_sampling_rate}Гц ===== ")
+            print(f"===== ресемплированные окна сохранены ({resampled_path})")
+            print(f"===== окон {len(all_resampled)} частота {target_sampling_rate}Гц ")
 
         return all_windows
 
@@ -315,13 +315,13 @@ class ParticipantDataComputing:
         self.aligned = {participant: self.align_timestamps(participant) for participant in participants}
         # for participant in participants:
         #     aligned = self.aligned[participant]
-            # print(f"===== {participant} =====")
+            # print(f"===== {participant}")
             # self.describe_time("PPG      ", aligned["ppg"])
             # self.describe_time("Reference", aligned["reference"])
         os.makedirs(RESULTS_DIR, exist_ok=True)
         summary_path = os.path.join(os.path.join(RESULTS_DIR, "timestamps"), "participant_ppg_hr_timestamps_alignment.csv")
         self.build_summary(participants, self.aligned, aligned=True).to_csv(summary_path, index=False)
-        print(f"===== временные метки выравнены =====")
+        print(f"===== временные метки выравнены")
         return self.aligned
 
     def participants(self) -> list:
@@ -338,13 +338,13 @@ class ParticipantDataComputing:
         self.loaded = {participant: self.load_participant(participant) for participant in participants}
         # for participant in participants:
         #     loaded = self.loaded[participant]
-            # print(f"===== {participant} =====")
+            # print(f"===== {participant}")
             # self.print_summary("PPG      ", loaded["ppg"])
             # self.print_summary("Reference", loaded["reference"])
         os.makedirs(os.path.join(RESULTS_DIR, "timestamps"), exist_ok=True)
         summary_path = os.path.join(os.path.join(RESULTS_DIR, "timestamps"), "participant_ppg_hr_timestamps.csv")
         self.build_summary(participants, self.loaded, aligned=False).to_csv(summary_path, index=False)
-        print(f"===== временные метки загружены =====")
+        print(f"===== временные метки загружены")
         return self.loaded
 
 
