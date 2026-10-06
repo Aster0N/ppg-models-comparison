@@ -11,3 +11,6 @@ data_raw/results/Denoised_Result/Wiener
 data_processed/*
 
 results/baseline/*
+
+# веса моделей
+src/models/*/weights/
