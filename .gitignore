@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
 *.md
+!README.md
 *.txt
 
 data_raw/WindowData/
@@ -14,3 +15,11 @@ results/baseline/*
 
 # веса моделей
 src/models/*/weights/
+
+!requirements.txt
+
+.venv/
+
+task_info/
+
+.vscode
