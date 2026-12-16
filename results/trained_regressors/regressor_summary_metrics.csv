@@ -1,0 +1,8 @@
+model_name,regressor_name,split,n_windows,mae_bpm,rmse_bpm
+papagei_s,ridge,GroupKFold(5) out-of-fold,43581,12.743085861206055,38.94090270996094
+papagei_s,random_forest,GroupKFold(5) out-of-fold,43581,13.048983573913574,18.230379104614258
+papagei_s,hist_gradient_boosting,GroupKFold(5) out-of-fold,43581,11.609549522399902,17.12542724609375
+pulseppg,ridge,GroupKFold(5) out-of-fold,43581,8.462480545043945,13.632426261901855
+pulseppg,random_forest,GroupKFold(5) out-of-fold,43581,8.506827354431152,14.070850372314453
+pulseppg,hist_gradient_boosting,GroupKFold(5) out-of-fold,43581,7.631463527679443,13.479204177856445
+peak_baseline,-,same_windows_as_embeddings,43577,8.532693862915039,18.332380294799805

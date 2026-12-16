@@ -1,0 +1,8 @@
+method_id,method_label,n_windows,n_participants,mae_bpm,rmse_bpm
+peak_baseline,Peak baseline,43577,23,8.53269349408847,18.332381258639618
+papagei_s_ridge,PaPaGei + Ridge,43581,23,12.74308681744338,38.94090568249384
+papagei_s_random_forest,PaPaGei + Random Forest,43581,23,13.048982848580803,18.230378844753382
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,43581,23,11.609549446456025,17.125425651577853
+pulseppg_ridge,PulsePPG + Ridge,43581,23,8.462480263761732,13.632426458150393
+pulseppg_random_forest,PulsePPG + Random Forest,43581,23,8.506827671118147,14.070850361615086
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,43581,23,7.63146381712214,13.479203998182642

@@ -1,0 +1,162 @@
+method_id,method_label,n_windows,n_participants,mae_bpm,rmse_bpm,participant_id
+peak_baseline,Peak baseline,1856,1,7.418008474715853,14.718885447619806,2
+peak_baseline,Peak baseline,1874,1,5.468251106387221,9.917802997555265,3
+peak_baseline,Peak baseline,1868,1,8.916396909148139,17.770917188952257,4
+peak_baseline,Peak baseline,1912,1,8.657401809542161,18.06361804452358,5
+peak_baseline,Peak baseline,1866,1,7.0520605001966405,12.677287412720185,6
+peak_baseline,Peak baseline,1885,1,6.5190667785875265,14.760407895484756,7
+peak_baseline,Peak baseline,1868,1,5.161325505439002,11.174991000706546,8
+peak_baseline,Peak baseline,1922,1,5.167346117517963,13.175691919001615,9
+peak_baseline,Peak baseline,1911,1,13.721685679694104,25.83563067007428,10
+peak_baseline,Peak baseline,1895,1,10.371860922700158,22.70282650816529,11
+peak_baseline,Peak baseline,1917,1,6.341014897714048,13.28078352142577,12
+peak_baseline,Peak baseline,1931,1,12.011797966532317,26.43344523866533,13
+peak_baseline,Peak baseline,1909,1,7.599191368264441,16.29673013921212,14
+peak_baseline,Peak baseline,1898,1,10.036376756091,16.334910687139512,15
+peak_baseline,Peak baseline,1918,1,13.781592611650352,24.12935103846478,16
+peak_baseline,Peak baseline,1934,1,8.2465162872847,15.7870115194237,17
+peak_baseline,Peak baseline,1831,1,6.025511243429815,12.445243007441738,18
+peak_baseline,Peak baseline,1919,1,12.008143400726361,25.724712750597533,19
+peak_baseline,Peak baseline,1903,1,4.705244971735524,10.402830856033404,20
+peak_baseline,Peak baseline,1914,1,6.867284435744069,15.706704935698422,21
+peak_baseline,Peak baseline,1820,1,9.311312401765527,18.953730358423662,22
+peak_baseline,Peak baseline,1901,1,13.17489293476806,28.033360424662625,23
+peak_baseline,Peak baseline,1925,1,7.404130752000003,18.180434209091842,24
+papagei_s_ridge,PaPaGei + Ridge,1856,1,8.671536565732758,12.500474563327357,2
+papagei_s_ridge,PaPaGei + Ridge,1875,1,9.863443099733333,15.46423850308192,3
+papagei_s_ridge,PaPaGei + Ridge,1869,1,13.446908716532905,20.06088065733275,4
+papagei_s_ridge,PaPaGei + Ridge,1912,1,11.407193323744773,17.021102686176306,5
+papagei_s_ridge,PaPaGei + Ridge,1866,1,9.637288186495176,13.98590363507744,6
+papagei_s_ridge,PaPaGei + Ridge,1885,1,10.174182051458885,14.09534822045797,7
+papagei_s_ridge,PaPaGei + Ridge,1868,1,9.898491544432549,13.332603377944928,8
+papagei_s_ridge,PaPaGei + Ridge,1922,1,11.13313651456816,17.035214410339005,9
+papagei_s_ridge,PaPaGei + Ridge,1911,1,12.555282275771846,19.11481720812283,10
+papagei_s_ridge,PaPaGei + Ridge,1895,1,9.952962586279684,17.247558036575143,11
+papagei_s_ridge,PaPaGei + Ridge,1918,1,9.41818332168926,17.048272938835105,12
+papagei_s_ridge,PaPaGei + Ridge,1931,1,20.015690961677887,25.21251985375519,13
+papagei_s_ridge,PaPaGei + Ridge,1909,1,7.720979231534836,12.69072917982642,14
+papagei_s_ridge,PaPaGei + Ridge,1898,1,9.308465349841939,14.664154561863157,15
+papagei_s_ridge,PaPaGei + Ridge,1918,1,19.807666147236706,33.44979217527776,16
+papagei_s_ridge,PaPaGei + Ridge,1934,1,8.964451616856257,12.076861074667233,17
+papagei_s_ridge,PaPaGei + Ridge,1831,1,15.034395900600764,35.34550284170785,18
+papagei_s_ridge,PaPaGei + Ridge,1920,1,12.2407590921875,20.314869129550967,19
+papagei_s_ridge,PaPaGei + Ridge,1903,1,12.285481025748819,27.550604678232663,20
+papagei_s_ridge,PaPaGei + Ridge,1914,1,9.736874583594568,16.252474931027958,21
+papagei_s_ridge,PaPaGei + Ridge,1820,1,32.722743185714286,165.00883604053087,22
+papagei_s_ridge,PaPaGei + Ridge,1901,1,14.533241752235666,19.820032471451537,23
+papagei_s_ridge,PaPaGei + Ridge,1925,1,15.191172176831168,21.50324225480122,24
+papagei_s_random_forest,PaPaGei + Random Forest,1856,1,9.922940427262931,14.491313202567023,2
+papagei_s_random_forest,PaPaGei + Random Forest,1875,1,11.347049912,17.294704978875085,3
+papagei_s_random_forest,PaPaGei + Random Forest,1869,1,14.305287652220436,18.354534074153186,4
+papagei_s_random_forest,PaPaGei + Random Forest,1912,1,12.342141911610879,17.04354615555591,5
+papagei_s_random_forest,PaPaGei + Random Forest,1866,1,11.396365974812431,16.072555704749746,6
+papagei_s_random_forest,PaPaGei + Random Forest,1885,1,12.576178440318301,16.701179051865154,7
+papagei_s_random_forest,PaPaGei + Random Forest,1868,1,16.98592541059957,18.47473791844102,8
+papagei_s_random_forest,PaPaGei + Random Forest,1922,1,12.479708887096773,20.279796730437187,9
+papagei_s_random_forest,PaPaGei + Random Forest,1911,1,13.509764373103089,18.61721611272588,10
+papagei_s_random_forest,PaPaGei + Random Forest,1895,1,10.306277396306069,16.877799444273265,11
+papagei_s_random_forest,PaPaGei + Random Forest,1918,1,10.53179609801877,18.81353805824547,12
+papagei_s_random_forest,PaPaGei + Random Forest,1931,1,20.194756240807873,24.303999380689767,13
+papagei_s_random_forest,PaPaGei + Random Forest,1909,1,7.777828245154532,11.833527260531842,14
+papagei_s_random_forest,PaPaGei + Random Forest,1898,1,9.233559921496312,14.115522956432237,15
+papagei_s_random_forest,PaPaGei + Random Forest,1918,1,26.934551228362878,31.106929828056035,16
+papagei_s_random_forest,PaPaGei + Random Forest,1934,1,10.023515323164427,12.580386721550923,17
+papagei_s_random_forest,PaPaGei + Random Forest,1831,1,13.438082158929546,16.689617896573516,18
+papagei_s_random_forest,PaPaGei + Random Forest,1920,1,12.4909644328125,15.943473274166005,19
+papagei_s_random_forest,PaPaGei + Random Forest,1903,1,7.665188057277981,11.554902812405372,20
+papagei_s_random_forest,PaPaGei + Random Forest,1914,1,9.697975869383491,16.221088678413505,21
+papagei_s_random_forest,PaPaGei + Random Forest,1820,1,18.367782283516483,24.056899970119968,22
+papagei_s_random_forest,PaPaGei + Random Forest,1901,1,14.932069409784322,19.39869884136583,23
+papagei_s_random_forest,PaPaGei + Random Forest,1925,1,13.74458350909091,17.039595855795188,24
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1856,1,8.18691541325431,12.832166653935216,2
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1875,1,9.838686700266665,16.180963852882023,3
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1869,1,12.513635551096844,17.278302602691095,4
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1912,1,10.845178049163177,16.236846165000937,5
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1866,1,9.55224849732047,14.042771683402249,6
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1885,1,10.697606588859417,15.12027840673892,7
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1868,1,14.76338942987152,16.950021873793812,8
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1922,1,10.561581685223725,18.388191614863704,9
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1911,1,12.143168598639456,17.773660978213687,10
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1895,1,9.211393037994723,15.991196949664243,11
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1918,1,9.692067395203336,17.848094525762406,12
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1931,1,17.814600465561885,23.04669107722524,13
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1909,1,8.12451454845469,12.017608422644184,14
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1898,1,8.929717421496314,13.383429752331962,15
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1918,1,24.232497802398335,29.13357542211247,16
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1934,1,8.494573631334022,11.952433846125682,17
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1831,1,9.978933309120698,14.308547750343223,18
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1920,1,12.035285082291667,15.62035726495077,19
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1903,1,7.663874289017341,12.223184239554437,20
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1914,1,8.254504157784744,15.103853454792121,21
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1820,1,17.19992466153846,22.846322463629637,22
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1901,1,13.42126414676486,18.12785713906206,23
+papagei_s_hist_gradient_boosting,PaPaGei + Gradient Boosting,1925,1,12.845124736623378,16.958574334453395,24
+pulseppg_ridge,PulsePPG + Ridge,1856,1,7.349512559806034,11.163115525650989,2
+pulseppg_ridge,PulsePPG + Ridge,1875,1,6.064401772800001,9.267858444047212,3
+pulseppg_ridge,PulsePPG + Ridge,1869,1,8.299298293739968,11.398757646566118,4
+pulseppg_ridge,PulsePPG + Ridge,1912,1,8.186618811715482,12.46770192521037,5
+pulseppg_ridge,PulsePPG + Ridge,1866,1,7.199577595927116,10.259942809931864,6
+pulseppg_ridge,PulsePPG + Ridge,1885,1,6.6350241984084875,9.932782136631989,7
+pulseppg_ridge,PulsePPG + Ridge,1868,1,9.241751161134903,12.94523542786172,8
+pulseppg_ridge,PulsePPG + Ridge,1922,1,7.5136440728407905,12.56046975204888,9
+pulseppg_ridge,PulsePPG + Ridge,1911,1,9.3452572281528,14.871822691059114,10
+pulseppg_ridge,PulsePPG + Ridge,1895,1,11.397027622163588,15.40143986701312,11
+pulseppg_ridge,PulsePPG + Ridge,1918,1,6.978910997393118,11.470107228471628,12
+pulseppg_ridge,PulsePPG + Ridge,1931,1,12.098752359917142,21.059347729111643,13
+pulseppg_ridge,PulsePPG + Ridge,1909,1,7.222881237820847,10.551282837928374,14
+pulseppg_ridge,PulsePPG + Ridge,1898,1,8.396322846680718,12.445117719707065,15
+pulseppg_ridge,PulsePPG + Ridge,1918,1,9.742409445255477,14.572040900282857,16
+pulseppg_ridge,PulsePPG + Ridge,1934,1,5.75504656204757,8.251680396660095,17
+pulseppg_ridge,PulsePPG + Ridge,1831,1,9.640229149098852,14.387812160650531,18
+pulseppg_ridge,PulsePPG + Ridge,1920,1,9.522675035416666,19.553057536375174,19
+pulseppg_ridge,PulsePPG + Ridge,1903,1,9.084898015764583,15.203734033161096,20
+pulseppg_ridge,PulsePPG + Ridge,1914,1,5.890433294148381,10.442314679819523,21
+pulseppg_ridge,PulsePPG + Ridge,1820,1,9.84596581868132,15.97426124401662,22
+pulseppg_ridge,PulsePPG + Ridge,1901,1,8.812995346659655,15.542256541388902,23
+pulseppg_ridge,PulsePPG + Ridge,1925,1,10.42355653142857,15.399714735555479,24
+pulseppg_random_forest,PulsePPG + Random Forest,1856,1,6.996228365301723,10.47643895133818,2
+pulseppg_random_forest,PulsePPG + Random Forest,1875,1,5.784436091200001,9.14691217313092,3
+pulseppg_random_forest,PulsePPG + Random Forest,1869,1,8.144976079721776,11.378559435394887,4
+pulseppg_random_forest,PulsePPG + Random Forest,1912,1,8.49991445711297,13.799149750705919,5
+pulseppg_random_forest,PulsePPG + Random Forest,1866,1,6.768148699892819,10.121514322416441,6
+pulseppg_random_forest,PulsePPG + Random Forest,1885,1,6.829228175066314,10.091233451842967,7
+pulseppg_random_forest,PulsePPG + Random Forest,1868,1,12.13525433940043,14.98445115709431,8
+pulseppg_random_forest,PulsePPG + Random Forest,1922,1,7.648023515608742,13.144590701411527,9
+pulseppg_random_forest,PulsePPG + Random Forest,1911,1,9.094468067503925,15.099627336857882,10
+pulseppg_random_forest,PulsePPG + Random Forest,1895,1,8.80716487651715,14.49880067608595,11
+pulseppg_random_forest,PulsePPG + Random Forest,1918,1,7.08305612408759,12.368366806943756,12
+pulseppg_random_forest,PulsePPG + Random Forest,1931,1,14.036832443811496,22.932217635023026,13
+pulseppg_random_forest,PulsePPG + Random Forest,1909,1,6.3138965248821375,10.010293790622748,14
+pulseppg_random_forest,PulsePPG + Random Forest,1898,1,7.5365053503688095,10.995621448992862,15
+pulseppg_random_forest,PulsePPG + Random Forest,1918,1,9.392057500521377,14.991003469739855,16
+pulseppg_random_forest,PulsePPG + Random Forest,1934,1,6.946424273009307,8.94313326983735,17
+pulseppg_random_forest,PulsePPG + Random Forest,1831,1,11.37874660240306,15.129374968613815,18
+pulseppg_random_forest,PulsePPG + Random Forest,1920,1,9.1349526609375,20.639391341561918,19
+pulseppg_random_forest,PulsePPG + Random Forest,1903,1,7.832710592748293,14.592964226272414,20
+pulseppg_random_forest,PulsePPG + Random Forest,1914,1,5.636555183908046,11.272964501344497,21
+pulseppg_random_forest,PulsePPG + Random Forest,1820,1,10.905625132967034,17.486371094984218,22
+pulseppg_random_forest,PulsePPG + Random Forest,1901,1,8.76748000999474,15.775733285769837,23
+pulseppg_random_forest,PulsePPG + Random Forest,1925,1,10.083949024935064,15.504313511288943,24
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1856,1,6.579052754310346,11.3842033182466,2
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1875,1,5.3914425221333335,8.697104415086237,3
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1869,1,6.809994685393257,10.117205578230385,4
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1912,1,7.104731794456066,11.905114173687444,5
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1866,1,6.249109234726688,9.652317100056164,6
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1885,1,6.019898203713528,9.729098686689452,7
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1868,1,9.12303292665953,12.921200574660142,8
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1922,1,6.893709547346515,12.402763775282427,9
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1911,1,8.427467246991103,13.861121824798158,10
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1895,1,8.931431575725593,14.137608724218008,11
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1918,1,5.9900491011470285,10.88855745551992,12
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1931,1,10.654614242361468,21.268208381299797,13
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1909,1,5.918538425353588,9.40161263089182,14
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1898,1,7.957721831928346,11.889957984241308,15
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1918,1,9.119362215849844,14.297220142588792,16
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1934,1,5.635047391416753,8.427495800723253,17
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1831,1,8.35510672255598,13.438268979281707,18
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1920,1,9.320549165104167,21.162201683454523,19
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1903,1,7.537783468733578,14.870240336109521,20
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1914,1,5.11083050522466,9.936379847148492,21
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1820,1,9.530866675274725,16.41247108400348,22
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1901,1,7.662843766964755,15.181685749273738,23
+pulseppg_hist_gradient_boosting,PulsePPG + Gradient Boosting,1925,1,11.188269365714286,17.234516068889715,24

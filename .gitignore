@@ -12,6 +12,7 @@ data_raw/results/Denoised_Result/Wiener
 data_processed/*
 
 results/baseline/*
+results/trained_regressors/regressor_predictions.csv
 
 # веса моделей
 src/models/*/weights/
