@@ -5,12 +5,12 @@
 <details>
 <summary>Ссылки на используемые модели/датасеты</summary>
 
-[PaPaGei repo](https://github.com/Nokia-Bell-Labs/papagei-foundation-model)
-[PaPaGei предобученные веса](https://zenodo.org/records/13983110)
-[PulsePPG repo](https://github.com/maxxu05/pulseppg)
-[PulsePPG предобученные веса](https://zenodo.org/records/17345536)
-[датасет GalaxyPPG](https://zenodo.org/records/14635823)
-[репозиторий с дополнительным кодом](https://github.com/Kaist-ICLab/GalaxyPPG-Supplementary-Code)
+- [PaPaGei repo](https://github.com/Nokia-Bell-Labs/papagei-foundation-model)
+- [PaPaGei предобученные веса](https://zenodo.org/records/13983110)
+- [PulsePPG repo](https://github.com/maxxu05/pulseppg)
+- [PulsePPG предобученные веса](https://zenodo.org/records/17345536)
+- [датасет GalaxyPPG](https://zenodo.org/records/14635823)
+- [репозиторий с дополнительным кодом](https://github.com/Kaist-ICLab/GalaxyPPG-Supplementary-Code)
 
 </details>
 
@@ -32,6 +32,7 @@ py -3.10 -m venv .venv
 ```
 
 **Активация .venv:**
+
 <u>powershell</u>
 
 ```powershell
@@ -88,48 +89,48 @@ python -c "import pyPPG; print('pyPPG ok')"
 
 ```text
 data_raw/
-  Dataset/                      исходные данные GalaxyPPG
-  *                             выполнение и доработка Supplementary-Code
+  Dataset/                          исходные данные GalaxyPPG
+  *                                 выполнение и доработка Supplementary-Code
 data_processed/
-  windows.csv                   исходные окна
-  windows_resampled.csv         окна, приведённые к 25 Гц
-  windows_for_papagei.npz       входы PaPaGei: (N, 1, 1250)
-  windows_for_pulseppg.npz      входы PulsePPG: (N, 1, 500)
-  embeddings_papagei_s.npz      эмбеддинги PaPaGei: (N, 512)
-  embeddings_pulseppg.npz       эмбеддинги PulsePPG: (N, 512)
+  windows.csv                       исходные окна
+  windows_resampled.csv             окна, приведённые к 25 Гц
+  windows_for_papagei.npz           входы PaPaGei: (N, 1, 1250)
+  windows_for_pulseppg.npz          входы PulsePPG: (N, 1, 500)
+  embeddings_papagei_s.npz          эмбеддинги PaPaGei: (N, 512)
+  embeddings_pulseppg.npz           эмбеддинги PulsePPG: (N, 512)
 
 notebooks/
-  preprocessing.ipynb           1. запуск инспекции и предобработки данных
-  baseline.ipynb                2. запуск самописного алгоритма peak-baseline
-  train_models.ipynb            3. подготовка входов, эмбеддинги, обучение регрессоров
-  evaluate_hr_predictions.ipynb 4. расчёт метрик и отображение графиков
+  preprocessing.ipynb               1. запуск инспекции и предобработки данных
+  baseline.ipynb                    2. запуск самописного алгоритма peak-baseline
+  train_models.ipynb                3. подготовка входов, эмбеддинги, обучение регрессоров
+  evaluate_hr_predictions.ipynb     4. расчёт метрик и отображение графиков
 
 results/
-  galaxyPPG_inspection/         схемы и список исходных CSV-файлов
-  timestamps/                   сводки по временным меткам и выравниванию
-  baseline/                     предсказания базового алгоритма
-  trained_regressors/           метрики и предсказания обученных регрессоров
-  evaluation/                   итоговые метрики и графики
+  galaxyPPG_inspection/             схемы и список исходных CSV-файлов
+  timestamps/                       сводки по временным меткам и выравниванию
+  baseline/                         предсказания базового алгоритма
+  trained_regressors/               метрики и предсказания обученных регрессоров
+  evaluation/                       итоговые метрики и графики
 
 src/
-  config.py                     пути к данным и результатам
+  config.py                         пути к данным и результатам
   preprocessing/
-    inspect_source_data.py      инспекция исходных файлов
-    prepare_data.py             выравнивание, окна, метки, ресемплинг
+    inspect_source_data.py          инспекция исходных файлов
+    prepare_data.py                 выравнивание, окна, метки, ресемплинг
   baseline/
-    peak_hr.py                  базовый алгоритм ЧСС по пикам
+    peak_hr.py                      базовый алгоритм ЧСС по пикам
   models/
-    prepare_model_inputs.py     1. подготовка входов для моделей
+    prepare_model_inputs.py         1. подготовка входов для моделей
     extract_papagei_embeddings.py   2. извлечение эмбеддингов PaPaGei
     extract_pulseppg_embeddings.py  3. извлечение эмбеддингов PulsePPG
-    train_hr_regressors.py      4. обучение Ridge/RF/HistGB по эмбеддингам
-    evaluate_hr_predictions.py  5. итоговые метрики и графики
-    papagei-foundation-model/   клонированный репозиторий PaPaGei
-    pulseppg/                   клонированный репозиторий PulsePPG
+    train_hr_regressors.py          4. обучение Ridge/RF/HistGB по эмбеддингам
+    evaluate_hr_predictions.py      5. итоговые метрики и графики
+    papagei-foundation-model/       клонированный репозиторий PaPaGei
+    pulseppg/                       клонированный репозиторий PulsePPG
 
-requirements.txt               основные зависимости
-requirements-step3.txt         зависимости для шага 3
-отчёт.txt                      краткий отчёт по сравнению моделей
+requirements.txt                    основные зависимости
+requirements-step3.txt              зависимости для шага 3
+отчёт.txt                           краткий отчёт по сравнению моделей
 ```
 
 ## 3. Как запускать проект
